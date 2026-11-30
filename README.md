@@ -1,51 +1,45 @@
 # harmsandhu.com
 
-Personal site. Built with Astro, hosted free on GitHub Pages, published automatically every time you push to `main`.
+The source for my personal site, [harmsandhu.com](https://harmsandhu.com).
 
-## Everyday edits
+I lead platform and AI products that redesign enterprise workflows, so systems handle the routine and people handle what matters. This site is where I show that work and the things I build on my own time.
 
-- **Links (LinkedIn, GitHub, email):** fill them in at `src/config.ts`. Empty ones stay hidden.
-- **Page text:** `src/pages/index.astro`.
-- **Turn on Writing:** set `showWriting: true` in `src/config.ts`.
-- **New article:** copy `src/content/articles/example-draft.md`, rename it (the file name becomes the web address), write, and set `draft: false`.
+## Why I built it
 
-Commit and push: the site updates in about a minute.
+A CV says what I've done. I wanted somewhere that shows it: how I think about workflows, AI and the line between what systems should do and what people should do, plus working prototypes people can click through.
 
-To preview on your own computer: `npm install`, then `npm run dev`, and open http://localhost:4321.
+I also wanted to build it myself rather than use a template. I'm a product leader, not an engineer, and I wanted to see how far I could take real code by making the product and design calls and using AI as my engineering partner.
 
-## One-time setup
+## What's on it
 
-### 1. Put the code on GitHub
-1. Create a new repository on GitHub (for example `harmsandhu-site`). Public is fine.
-2. From this folder:
-   ```
-   git remote add origin https://github.com/YOUR-USERNAME/harmsandhu-site.git
-   git branch -M main
-   git push -u origin main
-   ```
+- **Document intelligence:** the AI product I lead that turns incoming faxes, scans and files into fields a claims system can use.
+- **[Fireside](https://harmsandhu.com/projects/fireside/):** a subscription product for sharing live speakers across companies, built end to end on my own. The case study covers how it was built and what went wrong.
+- **[Baseline](https://harmsandhu.com/baseline/):** a clickable prototype of a patient-facing health dashboard that brings lab results and wearable data into one view. It uses synthetic data.
 
-### 2. Turn on GitHub Pages
-1. In the repository: **Settings > Pages**.
-2. Under **Build and deployment > Source**, choose **GitHub Actions**.
-3. Open the **Actions** tab and wait for "Deploy to GitHub Pages" to finish (green tick).
-4. Back in **Settings > Pages**, under **Custom domain**, enter `harmsandhu.com` and save.
+## How it's built
 
-### 3. Point harmsandhu.com at GitHub (GoDaddy)
-In GoDaddy: **My Products > harmsandhu.com > DNS**.
+- **[Astro](https://astro.build)** for a fast, static site with almost no JavaScript.
+- **GitHub Pages** for free hosting, with a GitHub Action that publishes every push to `main` in about a minute.
+- **Claude** as a coding partner. I set the direction, wrote the copy and made the design decisions; Claude wrote most of the code.
+- **Plain CSS** with one type system and one accent colour, and no UI framework.
 
-1. Delete any existing **A** record for `@` (GoDaddy usually adds a "Parked" one).
-2. Add four **A** records, Name `@`, one for each value:
-   - `185.199.108.153`
-   - `185.199.109.153`
-   - `185.199.110.153`
-   - `185.199.111.153`
-3. Edit the **CNAME** record named `www` so its value is `YOUR-USERNAME.github.io` (add it if missing).
-4. Leave email records (MX, TXT) alone.
+```
+src/pages/index.astro     Home page text and sections
+src/config.ts             Site name, links and feature switches
+src/components/           The document-flow animation and diagrams
+src/content/articles/     Writing (hidden until it's ready)
+public/                   Prototypes and images
+```
 
-DNS can take from a few minutes to 24 hours. Then, in **Settings > Pages**, tick **Enforce HTTPS** once GitHub allows it.
+## Run it locally
 
-### 4. Send harmsandhu.ca to the .com (GoDaddy)
-**My Products > harmsandhu.ca > DNS > Forwarding**: add forwarding to `https://harmsandhu.com`, type **Permanent (301)**.
+```
+npm install
+npm run dev
+```
 
-### 5. Recommended: verify the domain with GitHub
-**GitHub profile Settings > Pages > Add a domain**, enter `harmsandhu.com`, and add the TXT record it gives you in GoDaddy DNS. This stops anyone else's GitHub repository from claiming your domain.
+Then open http://localhost:4321.
+
+## Get in touch
+
+The best way to reach me is on [LinkedIn](https://linkedin.com/in/harmsandhu).
