@@ -2,9 +2,9 @@
 
 export const SITE = {
   name: 'Harm Sand',
-  title: 'Harm Sand | AI, claims and payer technology',
+  title: 'Harm Sand | Platform and AI product leader',
   description:
-    'Product leader for AI, claims and payer technology in regulated insurance and healthcare.',
+    'Platform and AI product leader redesigning enterprise workflows so systems handle the routine and people handle what matters.',
 
   // Set to true once you have one or two articles ready.
   // When false, the Writing page and every article page are left out of the site.
