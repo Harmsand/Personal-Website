@@ -4,7 +4,7 @@ export const SITE = {
   name: 'Harm Sand',
   title: 'Harm Sand | Platform and AI product leader',
   description:
-    'Platform and AI product leader redesigning enterprise workflows so systems handle the routine and people handle what matters.',
+    'Platform and AI product leader redesigning enterprise workflows so systems handle the routine and people do their best work.',
 
   // Set to true once you have one or two articles ready.
   // When false, the Writing page and every article page are left out of the site.

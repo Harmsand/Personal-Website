@@ -2,7 +2,7 @@
 
 The source for my personal site, [harmsandhu.com](https://harmsandhu.com).
 
-I lead platform and AI products that redesign enterprise workflows, so systems handle the routine and people handle what matters. This site is where I show that work and the things I build on my own time.
+I lead platform and AI products that redesign enterprise workflows, so systems handle the routine and people do their best work. This site is where I show that work and the things I build on my own time.
 
 ## Why I built it
 
