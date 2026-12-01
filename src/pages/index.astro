@@ -90,8 +90,10 @@ const linkedinIsButton = !SITE.email && !!SITE.linkedin;
 <Base>
   <section class="hero container">
     <div class="intro">
-    <img class="portrait" src="/img/harm.jpg" alt="Harm Sand" width="640" height="800" />
-    <h1>{SITE.name}</h1>
+    <div class="namerow">
+      <img class="portrait" src="/img/harm-sq.jpg" alt="Harm Sand" width="480" height="480" />
+      <h1>{SITE.name}</h1>
+    </div>
     <p class="line">
       I lead platform and AI products that redesign enterprise workflows, so systems handle the routine and people do their best work.
     </p>
@@ -224,8 +226,9 @@ const linkedinIsButton = !SITE.email && !!SITE.linkedin;
     margin: 1.5rem 0 0;
   }
 
-  .portrait { display: block; width: 9rem; height: auto; margin: 0 0 2rem; }
-  @media (max-width: 40rem) { .portrait { width: 7.5rem; } }
+  .namerow { display: flex; align-items: center; gap: 1.5rem; }
+  .portrait { display: block; width: 6.5rem; height: 6.5rem; flex: none; border-radius: 6px; }
+  @media (max-width: 40rem) { .portrait { width: 5rem; height: 5rem; } .namerow { gap: 1rem; } }
 
   .hero .who { margin: 0.75rem 0 0; max-width: 34rem; color: var(--muted); }
 
